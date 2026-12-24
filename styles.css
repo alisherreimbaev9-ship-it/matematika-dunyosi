@@ -1,0 +1,23 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', system-ui, sans-serif; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: #333; min-height: 100vh; }
+header { background: rgba(255,255,255,0.95); padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+.lang-switch button { margin-left: 0.5rem; padding: 0.4rem 0.8rem; border: none; border-radius: 20px; background: #eee; cursor: pointer; }
+.lang-switch button.active { background: #667eea; color: white; }
+h1 { color: #764ba2; font-size: 1.8rem; }
+.progress-bar { font-weight: bold; color: #667eea; }
+nav { display: flex; justify-content: center; gap: 1rem; padding: 1rem; background: rgba(255,255,255,0.8); }
+nav button { padding: 0.6rem 1.2rem; border: none; border-radius: 12px; background: white; cursor: pointer; font-weight: 600; transition: all 0.2s; }
+nav button.active, nav button:hover { background: #764ba2; color: white; }
+main { max-width: 900px; margin: 2rem auto; padding: 1rem; background: white; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.15); }
+section { display: none; }
+section.active { display: block; }
+.topic-card { background: #f8f9ff; border-radius: 12px; padding: 1rem; margin: 1rem 0; cursor: pointer; transition: transform 0.2s; border-left: 5px solid #667eea; }
+.topic-card:hover { transform: translateY(-3px); }
+.hidden { display: none; }
+button.primary { background: #667eea; color: white; padding: 0.8rem 1.5rem; border: none; border-radius: 12px; font-size: 1.1rem; cursor: pointer; }
+.quiz-question { font-size: 1.3rem; margin: 1.5rem 0; }
+.option { display: block; width: 100%; margin: 0.5rem 0; padding: 0.8rem; border: 2px solid #ddd; border-radius: 10px; background: white; cursor: pointer; text-align: left; }
+.option:hover { border-color: #667eea; }
+.correct { background: #d4edda !important; border-color: #28a745 !important; }
+.wrong { background: #f8d7da !important; border-color: #dc3545 !important; }
+#topic-content { margin-top: 1.5rem; padding: 1rem; background: #f0f4ff; border-radius: 12px; }

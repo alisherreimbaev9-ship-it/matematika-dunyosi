@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Matematika Dunyosi | Математика әлеми | Мир Математики</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="lang-switch">
+    <button data-lang="uz" class="active">O‘zbek</button>
+    <button data-lang="kaa">Qoraqolpoq</button>
+    <button data-lang="ru">Русский</button>
+  </div>
+  <h1 id="site-title">Matematika Dunyosi</h1>
+  <div class="progress-bar">
+    <span id="level-text">Daraja: 1</span>
+    <span id="points-text">Ball: 0</span>
+  </div>
+</header>
+
+<nav>
+  <button data-section="home" class="active">Bosh sahifa</button>
+  <button data-section="handbook">Qo‘llanma</button>
+  <button data-section="games">O‘yinlar</button>
+  <button data-section="progress">Mening natijalarim</button>
+</nav>
+
+<main>
+  <section id="home" class="active">
+    <h2 data-i18n="welcome">Xush kelibsiz!</h2>
+    <p data-i18n="intro">Bu yerda matematika o‘ynab o‘rganiladi. Qo‘llanmani o‘qing, o‘yin o‘ynang va ball yig‘ing!</p>
+  </section>
+
+  <section id="handbook">
+    <h2 data-i18n="handbook">Matematik qo‘llanma</h2>
+    <div class="topics">
+      <div class="topic-card" data-topic="fractions">
+        <h3 data-i18n="fractions">Kasrlar</h3>
+        <p data-i18n="fractions-desc">Kasrlar nima? Qanday qo‘shiladi va ayiriladi?</p>
+      </div>
+      <div class="topic-card" data-topic="percent">
+        <h3 data-i18n="percent">Foizlar</h3>
+        <p data-i18n="percent-desc">Foizni hisoblash oson yo‘li</p>
+      </div>
+      <div class="topic-card" data-topic="geometry">
+        <h3 data-i18n="geometry">Geometriya</h3>
+        <p data-i18n="geometry-desc">Shakllar, perimetr va yuza</p>
+      </div>
+    </div>
+    <div id="topic-content" class="hidden"></div>
+  </section>
+
+  <section id="games">
+    <h2 data-i18n="games">O‘yinlar</h2>
+    <div id="game-area">
+      <button id="start-quiz" data-i18n="start-quiz">Viktorina boshlash</button>
+      <div id="quiz" class="hidden"></div>
+    </div>
+  </section>
+
+  <section id="progress">
+    <h2 data-i18n="my-progress">Mening natijalarim</h2>
+    <p id="progress-info"></p>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
